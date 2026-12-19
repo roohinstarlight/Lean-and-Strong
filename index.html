@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ee">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Lean & Strong</title>
+<style>
+:root{--paper:#f6f4ee;--surface:#fffefa;--ink:#242e28;--muted:#65746a;--sage:#41624f;--pale:#e8eee6;--line:#dfe3d9;--shadow:0 8px 28px #25362b09}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button,input,select,textarea{min-width:0}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #9bb7a0;outline-offset:2px}main{max-width:760px;margin:auto;padding:0 20px 96px}header{padding:32px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font:clamp(28px,6.7vw,44px)/1.05 Georgia,serif;letter-spacing:-1.6px;margin:0}.mark{display:grid;place-items:center;width:43px;height:43px;border-radius:50%;background:var(--sage);color:white;font:25px Georgia}.muted,small{color:var(--muted)}h2{font:26px/1.15 Georgia,serif;letter-spacing:-.5px;margin:0 0 16px}h3{font-size:16px;margin:18px 0 8px}p{margin:8px 0 12px}.eyebrow{font:600 11px/1.2 system-ui;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted)}.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0;box-shadow:var(--shadow)}.hero{background:#294638;color:#fff}.hero .eyebrow,.hero .muted,.hero small{color:#c7d9cb}.hero h2{margin:0 0 10px}.hero .value{font:52px/1 Georgia;letter-spacing:-2px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}.metric{background:#ffffff0c;border:1px solid #ffffff1e;border-radius:12px;padding:12px}.metric strong{display:block;font:24px Georgia;letter-spacing:-.4px}.metric span{font-size:12px;color:#d4e0d5}label{display:block;font-weight:600;font-size:13px;margin:10px 0 0}input,select,textarea{display:block;width:100%;border:1px solid #ccd3c7;border-radius:10px;padding:11px 12px;background:white;color:var(--ink);margin-top:5px}input[type=file]{padding:8px;font-size:13px}input[type=checkbox]{display:inline;width:auto;accent-color:var(--sage);margin-right:7px}textarea{resize:vertical;min-height:85px}button{border:0;border-radius:11px;padding:12px 16px;color:white;background:var(--sage);font-weight:650;min-height:42px}.action{width:100%;margin-top:16px}.secondary{background:var(--pale);color:var(--ink)}.plain{background:transparent;color:var(--sage);text-decoration:underline;padding:6px;min-height:32px}.tiny{font-size:13px;min-height:34px;padding:7px 10px}.chip{background:#f0f2ed;padding:5px 9px;border-radius:8px;font:12px system-ui;color:var(--sage)}.tabs{display:flex;gap:5px;background:#e6e9e1;padding:5px;border-radius:14px;overflow:auto}.tabs button{white-space:nowrap;background:none;color:var(--muted);flex:1;padding:10px 8px;font-size:13px}.tabs button.active{background:var(--surface);color:var(--ink);box-shadow:0 2px 7px #25362b10}.dayrow{display:flex;align-items:center;justify-content:space-between;margin:12px 0}.dayrow label{margin:0}.dayrow input{width:auto;margin:0}.entry{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0}.entry:last-child{border:0}.entry b{overflow-wrap:anywhere}.entry .right{white-space:nowrap;text-align:right}.empty{color:var(--muted);padding:12px 0}.summary{background:var(--pale);padding:16px;border-radius:12px;margin:16px 0 0}.summary strong{font:28px Georgia}.status{min-height:20px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.error{color:#a33c29}.photo{display:block;max-width:100%;max-height:250px;object-fit:contain;border-radius:12px;margin-top:12px;background:#eee}.photo[hidden], [hidden]{display:none!important}details{border-top:1px solid var(--line);padding:12px 0;margin:12px 0}summary{cursor:pointer;color:var(--sage);font-weight:650}footer{font-size:12px;color:var(--muted);text-align:center;padding:18px}.hr{border:0;border-top:1px solid var(--line);margin:18px 0}.compact{margin:0}.notice{padding:12px;border-radius:12px;background:#f2efe5;font-size:13px}.inline-form{display:flex;gap:8px;align-items:flex-end}.inline-form label{flex:1}.inline-form button{margin-bottom:0}.small-control{max-width:180px}.history-date{font-weight:650;color:var(--sage);margin-top:16px}.progresslist{display:grid;gap:8px}.progressrow{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.footer-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.footer-actions button{font-size:13px}.fit{min-width:0;flex:1}@media(max-width:480px){main{padding:0 14px 72px}.panel{padding:17px}.tabs button{font-size:12px;padding:9px 7px}.grid{gap:8px}.entry{gap:8px}.entry .right{font-size:13px}.footer-actions{grid-template-columns:1fr}.brand{letter-spacing:-1px}}@media(prefers-reduced-motion:no-preference){button:hover{filter:brightness(.98)}}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.activity-options{border:0;padding:0;margin:0;min-width:0}.activity-option{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 14px;margin:8px 0;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:15px;font-weight:550;cursor:pointer}.activity-option:has(input:checked){background:var(--pale);border-color:#91ae98}.activity-option input[type=checkbox]{appearance:auto;flex-shrink:0;width:21px;height:21px;padding:0;margin:0;accent-color:var(--sage)}.activity-stat{display:flex;flex-direction:column;gap:3px;padding:14px;background:var(--pale);border-radius:12px}.activity-stat strong{font:30px Georgia;color:var(--sage)}.activity-stat span{font-size:13px;color:var(--muted)}.activity-summary{margin:10px 0}.activity-summary .chip{display:inline-block;margin:3px 5px 3px 0;font-size:13px}.activity-summary .muted{margin-top:6px}@media(max-width:530px){.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.tabs button{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">Food & wellness journal</div><h1 class="brand">Lean & Strong</h1></div><div class="mark" aria-hidden="true">L</div></header>
+<nav class="tabs" aria-label="App navigation">
+<button type="button" data-view="today" class="active">Today</button><button type="button" data-view="log">Log food</button><button type="button" data-view="exercise">Exercise</button><button type="button" data-view="recipes">Recipes</button><button type="button" data-view="history">History</button><button type="button" data-view="settings">Settings</button>
+</nav>
+<div class="dayrow"><label for="day">Diary date</label><input id="day" type="date" required></div>
+<div id="today" class="view">
+<section class="panel hero"><div class="eyebrow">Daily nutrition</div><div id="energy"></div><div id="metrics" class="metrics"></div></section>
+<section class="panel"><div class="row"><h2 class="compact">Food diary</h2><button class="tiny" data-jump="log">+ Log food</button></div><div id="meals"></div></section>
+<section class="panel"><div class="row"><h2 class="compact">Exercise</h2><button type="button" class="tiny secondary" data-jump="exercise">Log activity</button></div><div class="activity-summary" id="today-activity"></div></section>
+<section class="panel"><h2>Measurements</h2><form id="body"><div class="grid" id="bodyfields"></div><button class="secondary action">Save measurements</button></form><p class="status" id="body-status" role="status"></p></section>
+</div>
+<div id="log" class="view" hidden>
+<section class="panel"><h2>Log food</h2><form id="meal">
+<label>Food or drink name<input id="name" required maxlength="140" placeholder="e.g. Greek yogurt"></label>
+<label>Nutrition source<select id="source"><option value="Nutrition label">Nutrition label</option><option value="Measured estimate">Measured estimate</option><option value="Food photo estimate">Food photo estimate</option><option value="Barcode lookup">Barcode lookup</option><option value="Saved recipe">Saved recipe</option><option value="Manual entry">Manual entry</option></select></label>
+<details><summary>Use a photo or packaging</summary>
+<label>Food or label photo<input type="file" id="photo" accept="image/*" capture="environment"></label><img class="photo" id="preview" alt="Selected food or package" hidden>
+<p class="muted">For a meal photo, use a nutrition estimate and verify the portion. For a package, photograph the Nutrition Facts panel clearly.</p>
+<button type="button" class="secondary action" id="ocr">Read package label text</button><p class="status" role="status" id="ocr-status"></p>
+<label>Recognized or pasted label text<textarea id="ocr-text" placeholder="Check serving size, Calories, protein, total carbohydrate, total fat and fiber"></textarea></label>
+<button type="button" id="extract" class="secondary action">Extract visible nutrition values</button>
+<p class="muted">Experimental text recognition uses downloaded open-source OCR software. Only use values after checking them against the package. Photos are not sent to a recognition API.</p>
+</details>
+<details><summary>Look up a packaged product by barcode</summary><div class="inline-form"><label>Barcode number<input id="barcode" inputmode="numeric" pattern="[0-9]{8,14}" placeholder="Digits below the barcode"></label><button class="secondary" id="lookup" type="button">Look up</button></div><p class="status" id="barcode-status" role="status"></p><p class="muted">Sends the barcode number to Open Food Facts, a community-maintained database. Check every returned value against your package.</p></details>
+<div class="hr"></div>
+<h3>Nutrition values</h3>
+<p class="muted">Enter the values for one reference amount from a label, database, or estimate.</p>
+<div class="grid"><label>Reference amount<input type="number" id="base" min="0.001" step="any" value="100" required></label><label>Reference unit<select id="unit"><option value="g">grams (g)</option><option value="oz">ounces (oz)</option><option value="serving">servings</option></select></label></div>
+<div class="grid" id="fields"></div>
+<div class="hr"></div><h3>Amount you ate</h3>
+<div class="grid"><label>Amount<input type="number" id="amount" min="0.001" step="any" required placeholder="e.g. 150"></label><label>Unit<select id="amountunit"><option value="g">grams (g)</option><option value="oz">ounces (oz)</option></select></label></div>
+<label>Optional notes<input id="notes" maxlength="200" placeholder="Ingredients, brand, or portion details"></label>
+<div class="summary" id="calculated" aria-live="polite">Enter nutrition and portion information.</div>
+<p class="status" id="log-status" role="status"></p>
+<button class="action" id="save-meal">Save food to diary</button>
+<button class="secondary action" id="add-ingredient" type="button">Add as recipe ingredient</button>
+<button class="plain action" type="button" id="clear-meal">Clear form</button>
+</form></section>
+<section class="panel"><h2>Recently logged foods</h2><div id="recent"></div></section>
+</div>
+<div id="recipes" class="view" hidden>
+<section class="panel"><h2>Recipe builder</h2><p class="muted">In Log food, enter each ingredient and its weight, then choose “Add as recipe ingredient”.</p><label>Recipe name<input id="recipe-name" maxlength="140" placeholder="e.g. Banana bread"></label><div id="ingredients"></div><button class="secondary action" data-jump="log">+ Add an ingredient</button><label>Number of servings in entire recipe<input id="recipe-servings" type="number" step="any" min=".001" value="1"></label><div class="summary" id="recipe-total"></div><button id="save-recipe" class="action">Save recipe</button><p id="recipe-status" class="status" role="status"></p></section>
+<section class="panel"><h2>Saved recipes</h2><div id="saved-recipes"></div></section>
+</div>
+<div id="exercise" class="view" hidden>
+<section class="panel"><h2>Exercise journal</h2><form id="exercise-form">
+<fieldset class="activity-options"><legend class="muted">Select today's activities</legend>
+<label class="activity-option"><input type="checkbox" name="activity-type" value="Strength training">Strength training</label>
+<label class="activity-option"><input type="checkbox" name="activity-type" value="Cardio">Cardio</label>
+<label class="activity-option"><input type="checkbox" name="activity-type" value="Walking">Walking</label>
+<label class="activity-option"><input type="checkbox" name="activity-type" value="Stretching / Pilates">Stretching / Pilates</label>
+<label class="activity-option"><input type="checkbox" name="activity-type" value="Rest day">Rest day</label>
+</fieldset>
+<label>Total duration in minutes (optional)<input id="activity-minutes" type="number" inputmode="numeric" min="1" max="1440" step="1" placeholder="e.g. 40"></label>
+<button class="action">Save activity</button><p class="status" id="activity-status" role="status"></p>
+</form></section>
+<section class="panel"><h2>7-day activity summary</h2><div id="activity-week"></div></section>
+<section class="panel"><h2>Activity history</h2><div id="activity-history"></div></section>
+</div>
+<div id="history" class="view" hidden><section class="panel"><h2>7-day review</h2><div id="weekly"></div></section><section class="panel"><h2>Diary history</h2><div id="history-list"></div></section><section class="panel"><h2>Measurement history</h2><div id="body-history"></div></section></div>
+<div id="settings" class="view" hidden>
+<section class="panel"><h2>Personal nutrition references</h2><p class="muted">Optional reference values for your own tracking, rather than prescribed limits. Leave blank if you do not have a target. Use a clinician or registered dietitian's guidance if you need an individualized plan.</p><form id="targets"><div class="grid" id="targetfields"></div><button class="action">Save references</button></form><p class="status" id="target-status" role="status"></p></section>
+<section class="panel"><h2>Data & backup</h2><p>Your food diary, recipes, exercise and measurements are stored in your browser on this device. The published source code is public but contains no personalized values. Browser storage can be cleared, and data does not sync automatically across devices.</p><button class="secondary action" id="export">Export backup</button><label>Restore a previous backup<input type="file" id="restore" accept="application/json,.json"></label><p class="status" id="backup-status" role="status"></p></section>
+</div>
+<footer>Lean & Strong · Version 2.1</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const keys=['calories','protein','carbs','fat','fiber'];
+const labels={calories:'Calories (kcal)',protein:'Protein (g)',carbs:'Carbohydrates (g)',fat:'Fat (g)',fiber:'Fiber (g)',weight:'Weight (lb)',waist:'Waist (in)',abdomen:'Abdomen (in)',hips:'Hips (in)',exercise:'Activity (min)'};
+const bk=['weight','waist','abdomen','hips'], storageKey='leanStrong2';
+const activityTypes=['Strength training','Cardio','Walking','Stretching / Pilates','Rest day'];
+const blank=()=>({targets:{},days:{},recipes:[]});
+const dateStr=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const validNum=x=>x!==null&&x!==undefined&&x!==''&&Number.isFinite(Number(x))&&Number(x)>=0;
+const num=x=>validNum(x)?Number(x):null;
+const rounded=x=>Math.round(x*10)/10;
+const fmt=x=>x===null||x===undefined?'—':rounded(Number(x)).toLocaleString(undefined,{maximumFractionDigits:1});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function normalizeActivity(activity,legacyMinutes){
+ if(activity&&typeof activity==='object'){
+  let types=Array.isArray(activity.types)?activityTypes.filter(t=>activity.types.includes(t)):[];
+  if(types.length>1)types=types.filter(t=>t!=='Rest day');
+  let minutes=num(activity.minutes);if(minutes!==null&&(minutes<=0||minutes>1440))minutes=null;
+  if(types.includes('Rest day'))minutes=null;
+  return {types,minutes};
+ }
+ const minutes=num(legacyMinutes);
+ return {types:[],minutes:minutes!==null&&minutes>0&&minutes<=1440?minutes:null};
+}
+function activeDay(a){return a.types.some(t=>t!=='Rest day')||(!a.types.includes('Rest day')&&a.minutes!==null&&a.minutes>0)}
+function hasActivity(a){return a.types.length>0||a.minutes!==null}
+function activitySummary(entries){
+ const days=entries.map(a=>normalizeActivity(a));
+ return {active:days.filter(activeDay).length,rest:days.filter(a=>a.types.includes('Rest day')).length,minutes:days.reduce((total,a)=>total+(a.minutes||0),0),byType:Object.fromEntries(activityTypes.filter(t=>t!=='Rest day').map(t=>[t,days.filter(a=>a.types.includes(t)).length]))};
+}
+function sanitize(v){
+ if(!v||!v.days||!v.targets||typeof v.days!=='object')throw Error('Invalid diary file');
+ const clean=blank();
+ keys.forEach(k=>{if(validNum(v.targets[k]))clean.targets[k]=Number(v.targets[k])});
+ for(const [d,z] of Object.entries(v.days)){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!z||!Array.isArray(z.meals))continue;
+  const meals=z.meals.filter(m=>m&&typeof m.name==='string'&&validNum(m.calories)).map(m=>({name:m.name.slice(0,140),source:String(m.source||'Manual entry').slice(0,80),notes:String(m.notes||'').slice(0,200),portion:String(m.portion||'').slice(0,60),...Object.fromEntries(keys.map(k=>[k,num(m[k])]))}));
+  clean.days[d]={meals,body:Object.fromEntries(bk.filter(k=>validNum(z.body?.[k])).map(k=>[k,Number(z.body[k])])),activity:normalizeActivity(z.activity,z.body?.exercise)};
+ }
+ if(Array.isArray(v.recipes))clean.recipes=v.recipes.filter(r=>r&&typeof r.name==='string'&&validNum(r.calories)).map(r=>({name:r.name.slice(0,140),...Object.fromEntries(keys.map(k=>[k,num(r[k])]))}));
+ return clean;
+}
+let data=blank(), ingredients=[], editIndex=null, photoURL=null;
+try{const current=localStorage.getItem(storageKey),old=localStorage.getItem('leanStrong1');if(current)data=sanitize(JSON.parse(current));else if(old){data=sanitize(JSON.parse(old));data.targets={};}}catch(e){console.warn('Could not load previous data',e)}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(data));return true}catch(e){alert('Browser storage is unavailable or full. Export a backup before closing.');return false}}
+function status(id,message,error=false){$(id).textContent=message;$(id).classList.toggle('error',error)}
+function field(prefix,k){return '<label>'+labels[k]+'<input type="number" id="'+prefix+k+'" min="0" step="any" inputmode="decimal" '+(prefix==='m'&&k==='calories'?'required':'')+'></label>'}
+$('fields').innerHTML=keys.map(k=>field('m',k)).join('');
+$('bodyfields').innerHTML=bk.map(k=>field('b',k)).join('');
+$('targetfields').innerHTML=keys.map(k=>field('t',k)).join('');
+$('day').value=dateStr(new Date());
+function current(){return data.days[$('day').value]||{meals:[],body:{},activity:normalizeActivity(null)}}
+function ensure(){const d=$('day').value;if(!d)throw Error('Choose a diary date');return data.days[d]??={meals:[],body:{},activity:normalizeActivity(null)}}
+function sum(meals,k){let m=meals.filter(x=>validNum(x[k]));return m.length?m.reduce((a,x)=>a+Number(x[k]),0):null}
+function show(view){document.querySelectorAll('.view').forEach(el=>el.hidden=el.id!==view);document.querySelectorAll('[data-view]').forEach(el=>{el.classList.toggle('active',el.dataset.view===view);el.setAttribute('aria-current',el.dataset.view===view?'page':'false')});window.scrollTo({top:0,behavior:'auto'});render()}
+document.querySelectorAll('[data-view],[data-jump]').forEach(e=>e.onclick=()=>show(e.dataset.view||e.dataset.jump));
+function grams(n,u){return n*(u==='oz'?28.349523125:1)}
+function validPortion(base,amount,u,au){return Number.isFinite(base)&&base>0&&Number.isFinite(amount)&&amount>0&&((u==='serving')===(au==='serving'))}
+function calculate(){
+ const base=Number($('base').value),amount=Number($('amount').value),u=$('unit').value,au=$('amountunit').value;
+ if(!validPortion(base,amount,u,au)||!validNum($('mcalories').value))return null;
+ const ratio=u==='serving'?amount/base:grams(amount,au)/grams(base,u);
+ return Object.fromEntries(keys.map(k=>{const n=num($('m'+k).value);return [k,n===null?null:rounded(n*ratio)]}));
+}
+function setUnits(){const is=$('unit').value==='serving';const prev=$('amountunit').value;$('amountunit').innerHTML=is?'<option value="serving">servings</option>':'<option value="g">grams (g)</option><option value="oz">ounces (oz)</option>';if(!is&&prev==='oz')$('amountunit').value='oz'}
+function displayNutrition(n){return '<strong>'+fmt(n.calories)+' kcal</strong><div class="muted">Protein '+fmt(n.protein)+' g · Carbs '+fmt(n.carbs)+' g · Fat '+fmt(n.fat)+' g · Fiber '+fmt(n.fiber)+' g</div>'}
+function updateCalculation(){const n=calculate();$('calculated').innerHTML=n?displayNutrition(n):'Enter nutrition and portion information.'}
+$('meal').addEventListener('input',updateCalculation);$('unit').onchange=()=>{setUnits();updateCalculation()};
+function clearForm(){if(photoURL)URL.revokeObjectURL(photoURL);photoURL=null;$('meal').reset();$('preview').hidden=true;$('ocr-text').value='';$('barcode').value='';editIndex=null;$('save-meal').textContent='Save food to diary';setUnits();updateCalculation();status('log-status','');status('ocr-status','');status('barcode-status','')}
+$('clear-meal').onclick=clearForm;
+function readMeal(){const n=calculate();if(!$('name').value.trim()||!n||!$('meal').reportValidity())return null;return {name:$('name').value.trim(),source:$('source').value,notes:$('notes').value.trim(),portion:$('amount').value+' '+$('amountunit').value,...n}}
+$('meal').onsubmit=e=>{e.preventDefault();const m=readMeal();if(!m){status('log-status','Please check the calculation and required fields.',true);return}const d=ensure();if(editIndex!==null&&d.meals[editIndex])d.meals[editIndex]=m;else d.meals.push(m);save();clearForm();show('today')};
+$('add-ingredient').onclick=()=>{const m=readMeal();if(!m){status('log-status','Enter the ingredient, its nutrition and amount first.',true);return}ingredients.push(m);clearForm();show('recipes')};
+function fillMeal(m,index=null){
+ clearForm();$('name').value=m.name;$('source').value=m.source&&Array.from($('source').options).some(x=>x.value===m.source)?m.source:'Manual entry';$('notes').value=m.notes||'';$('base').value=1;$('unit').value='serving';setUnits();$('amount').value=1;keys.forEach(k=>$('m'+k).value=m[k]??'');editIndex=index;$('save-meal').textContent=index!==null?'Save changes':'Save food to diary';updateCalculation();show('log')
+}
+function render(){
+ const d=current(),cal=sum(d.meals,'calories'),t=data.targets;
+ $('energy').innerHTML='<div class="value">'+fmt(cal??0)+' <span style="font:16px system-ui;letter-spacing:0">kcal</span></div><p class="muted compact">'+(d.meals.length?d.meals.length+' food '+(d.meals.length===1?'entry':'entries'):'No food logged today')+(validNum(t.calories)?' · Reference: '+fmt(t.calories)+' kcal':'')+'</p>';
+ $('metrics').innerHTML=keys.slice(1).map(k=>'<div class="metric"><span>'+labels[k].replace(' (g)','')+'</span><strong>'+fmt(sum(d.meals,k))+' <small style="font-size:12px">g</small></strong>'+(validNum(t[k])?'<span>Reference '+fmt(t[k])+' g</span>':'')+'</div>').join('');
+ $('meals').innerHTML=d.meals.length?d.meals.map((m,i)=>'<div class="entry"><div class="fit"><b>'+esc(m.name)+'</b><div class="muted"><small>'+esc(m.portion||m.source)+' · '+esc(m.source)+'</small></div></div><div class="right"><b>'+fmt(m.calories)+' kcal</b><div><button class="plain tiny" data-edit="'+i+'">Edit</button> <button class="plain tiny" data-remove="'+i+'">Remove</button></div></div></div>').join(''):'<p class="empty">Your logged food will appear here.</p>';
+ $('meals').querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>fillMeal(d.meals[Number(b.dataset.edit)],Number(b.dataset.edit)));
+ $('meals').querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Remove this food entry?')){ensure().meals.splice(Number(b.dataset.remove),1);save();render()}});
+ bk.forEach(k=>$('b'+k).value=d.body[k]??'');keys.forEach(k=>$('t'+k).value=t[k]??'');
+ const dates=Object.keys(data.days).sort().reverse(),all=dates.flatMap(x=>[...data.days[x].meals].reverse()),recent=all.filter((m,i)=>all.findIndex(x=>x.name===m.name&&x.calories===m.calories)===i).slice(0,15);
+ $('recent').innerHTML=recent.length?recent.map((m,i)=>'<div class="entry"><div class="fit"><b>'+esc(m.name)+'</b><div class="muted">'+fmt(m.calories)+' kcal</div></div><button class="secondary tiny" data-use="'+i+'">Reuse</button></div>').join(''):'<p class="empty">No previous entries yet.</p>';
+ $('recent').querySelectorAll('[data-use]').forEach(b=>b.onclick=()=>fillMeal(recent[Number(b.dataset.use)]));
+ const end=new Date($('day').value+'T12:00:00'),start=new Date(end);start.setDate(start.getDate()-6);const week=dates.filter(x=>x>=dateStr(start)&&x<=$('day').value),logged=week.filter(x=>data.days[x].meals.length);
+ $('weekly').innerHTML='<p>'+logged.length+' of 7 days have food entries.</p>'+keys.map(k=>{const v=logged.map(x=>sum(data.days[x].meals,k)).filter(x=>x!==null);return '<div class="progressrow"><span>Average '+labels[k].toLowerCase()+'</span><b>'+fmt(v.length?v.reduce((a,b)=>a+b,0)/v.length:null)+'</b></div>'}).join('')+'<div class="progressrow"><span>Days with activity logged</span><b>'+activitySummary(week.map(x=>data.days[x].activity)).active+'</b></div>';
+ $('history-list').innerHTML=dates.filter(x=>data.days[x].meals.length).map((x,i)=>'<div class="entry"><div><b>'+esc(x)+'</b><div class="muted">'+data.days[x].meals.length+' entries · '+fmt(sum(data.days[x].meals,'calories'))+' kcal</div></div><button class="secondary tiny" data-date="'+esc(x)+'">View</button></div>').join('')||'<p class="empty">No food history yet.</p>';
+ $('history-list').querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{$('day').value=b.dataset.date;clearForm();show('today')});
+ $('body-history').innerHTML=dates.filter(x=>Object.keys(data.days[x].body).length).map(x=>'<div class="history-date">'+esc(x)+'</div>'+bk.filter(k=>data.days[x].body[k]!=null).map(k=>'<div class="progressrow"><span>'+labels[k]+'</span><b>'+fmt(data.days[x].body[k])+'</b></div>').join('')).join('')||'<p class="empty">No measurements recorded.</p>';renderRecipe();renderActivity(d,week,dates);
+}
+function activityText(a){
+ return a.types.length?a.types.join(' · '):a.minutes!==null?'Activity (type not specified)':'';
+}
+function renderActivity(d,week,dates){
+ const a=normalizeActivity(d.activity,d.body?.exercise);
+ document.querySelectorAll('[name="activity-type"]').forEach(c=>c.checked=a.types.includes(c.value));
+ $('activity-minutes').value=a.minutes??'';
+ $('activity-minutes').disabled=a.types.includes('Rest day');
+ $('today-activity').innerHTML=hasActivity(a)?(a.types.length?a.types.map(t=>'<span class="chip">'+esc(t)+'</span>').join(''):'<span class="chip">Activity (type not specified)</span>')+(a.minutes!==null?'<div class="muted">'+fmt(a.minutes)+' min</div>':''):'<p class="empty">No activity logged for this date.</p>';
+ const w=activitySummary(week.map(x=>data.days[x].activity));
+ $('activity-week').innerHTML='<div class="grid"><div class="activity-stat"><strong>'+w.active+'</strong><span>Active days</span></div><div class="activity-stat"><strong>'+fmt(w.minutes)+'</strong><span>Minutes recorded</span></div></div>'+Object.entries(w.byType).map(([t,n])=>'<div class="progressrow"><span>'+esc(t)+'</span><b>'+n+' '+(n===1?'day':'days')+'</b></div>').join('')+'<div class="progressrow"><span>Rest days logged</span><b>'+w.rest+'</b></div>';
+ $('activity-history').innerHTML=dates.filter(x=>hasActivity(normalizeActivity(data.days[x].activity))).map(x=>{const a=normalizeActivity(data.days[x].activity);return '<div class="entry"><div class="fit"><b>'+esc(x)+'</b><div class="muted">'+esc(activityText(a))+(a.minutes!==null?' · '+fmt(a.minutes)+' min':'')+'</div></div><button class="secondary tiny" data-activity-date="'+esc(x)+'">Edit</button></div>'}).join('')||'<p class="empty">Your activity history will appear here.</p>';
+ $('activity-history').querySelectorAll('[data-activity-date]').forEach(b=>b.onclick=()=>{$('day').value=b.dataset.activityDate;clearForm();status('activity-status','');show('exercise')});
+}
+const activityOptions=()=>Array.from(document.querySelectorAll('[name="activity-type"]'));
+activityOptions().forEach(box=>box.addEventListener('change',()=>{
+ if(box.checked){
+  if(box.value==='Rest day'){activityOptions().filter(c=>c!==box).forEach(c=>c.checked=false);$('activity-minutes').value=''}
+  else activityOptions().find(c=>c.value==='Rest day').checked=false;
+ }
+ $('activity-minutes').disabled=activityOptions().some(c=>c.value==='Rest day'&&c.checked);
+ status('activity-status','');
+}));
+$('exercise-form').onsubmit=e=>{
+ e.preventDefault();
+ if(!$('day').value){status('activity-status','Choose a diary date first.',true);return}
+ const types=activityOptions().filter(c=>c.checked).map(c=>c.value);
+ const minutes=$('activity-minutes').value;
+ const a=normalizeActivity({types,minutes});
+ if(minutes!==''&&!types.includes('Rest day')&&a.minutes===null){status('activity-status','Enter a valid number of minutes.',true);return}
+ ensure().activity=a;
+ const saved=save();render();status('activity-status',saved?'Activity saved.':'Could not save locally. Export a backup.',!saved);
+};
+$('day').onchange=()=>{clearForm();status('activity-status','');render()};
+$('body').onsubmit=e=>{e.preventDefault();ensure().body=Object.fromEntries(bk.filter(k=>validNum($('b'+k).value)).map(k=>[k,Number($('b'+k).value)]));save();render();status('body-status','Measurements saved.')};
+$('targets').onsubmit=e=>{e.preventDefault();data.targets=Object.fromEntries(keys.filter(k=>validNum($('t'+k).value)).map(k=>[k,Number($('t'+k).value)]));save();render();status('target-status','References saved.')};
+function recipeNutrition(){const s=Number($('recipe-servings').value);if(!ingredients.length||!Number.isFinite(s)||s<=0)return null;return Object.fromEntries(keys.map(k=>{const n=sum(ingredients,k);return [k,n===null?null:rounded(n/s)]}))}
+function renderRecipe(){
+ $('ingredients').innerHTML=ingredients.length?ingredients.map((m,i)=>'<div class="entry"><div class="fit"><b>'+esc(m.name)+'</b><div class="muted">'+esc(m.portion)+' · '+fmt(m.calories)+' kcal</div></div><button class="plain tiny" data-ri="'+i+'">Remove</button></div>').join(''):'<div class="empty">No ingredients added.</div>';
+ $('ingredients').querySelectorAll('[data-ri]').forEach(b=>b.onclick=()=>{ingredients.splice(Number(b.dataset.ri),1);renderRecipe()});
+ const n=recipeNutrition();$('recipe-total').innerHTML=n?'<div class="eyebrow">Per serving</div>'+displayNutrition(n)+'<p class="muted compact">Whole recipe: '+fmt(sum(ingredients,'calories'))+' kcal</p>':'Add ingredients and servings to calculate nutrition.';
+ $('saved-recipes').innerHTML=data.recipes.length?data.recipes.map((r,i)=>'<div class="entry"><div class="fit"><b>'+esc(r.name)+'</b><div class="muted">'+fmt(r.calories)+' kcal per serving</div></div><div><button class="secondary tiny" data-ruse="'+i+'">Log</button> <button class="plain tiny" data-rdel="'+i+'">Remove</button></div></div>').join(''):'<p class="empty">Save a recipe to reuse it.</p>';
+ $('saved-recipes').querySelectorAll('[data-ruse]').forEach(b=>b.onclick=()=>fillMeal({...data.recipes[Number(b.dataset.ruse)],source:'Saved recipe'}));
+ $('saved-recipes').querySelectorAll('[data-rdel]').forEach(b=>b.onclick=()=>{if(confirm('Remove saved recipe?')){data.recipes.splice(Number(b.dataset.rdel),1);save();renderRecipe()}})
+}
+$('recipe-servings').oninput=renderRecipe;$('save-recipe').onclick=()=>{const n=recipeNutrition(),name=$('recipe-name').value.trim();if(!n||!name){status('recipe-status','Enter a recipe name, ingredients and number of servings.',true);return}data.recipes.push({name,...n});save();ingredients=[];$('recipe-name').value='';$('recipe-servings').value=1;renderRecipe();status('recipe-status','Recipe saved.')};
+$('photo').onchange=()=>{if(photoURL)URL.revokeObjectURL(photoURL);const file=$('photo').files[0];$('preview').hidden=!file;if(file){photoURL=URL.createObjectURL(file);$('preview').src=photoURL;}else photoURL=null;status('ocr-status','')};
+let scriptLoading=null;
+function loadOCR(){if(window.Tesseract)return Promise.resolve(window.Tesseract);if(scriptLoading)return scriptLoading;scriptLoading=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';s.onload=()=>resolve(window.Tesseract);s.onerror=()=>{scriptLoading=null;reject(Error('OCR software could not load'))};document.head.append(s)});return scriptLoading}
+$('ocr').onclick=async()=>{const file=$('photo').files[0];if(!file){status('ocr-status','Choose a clear nutrition-label photo first.',true);return}let worker;const btn=$('ocr');btn.disabled=true;try{status('ocr-status','Downloading recognition software…');const T=await loadOCR();worker=await T.createWorker('eng',1,{logger:m=>{const progress=Number.isFinite(m.progress)?' '+Math.round(m.progress*100)+'%':'';status('ocr-status',m.status+progress)}});const result=await worker.recognize(file);$('ocr-text').value=result.data.text||'';status('ocr-status','Read complete. Check the recognized text, then extract and verify values.')}catch(e){status('ocr-status','Could not read this photo. Enter the nutrition values manually or paste the text.',true)}finally{try{if(worker)await worker.terminate()}catch{}btn.disabled=false}};
+function parseLabel(text){
+ const result={};
+ const serving=text.match(/serving\s*size[^\n]*?\(\s*(\d+(?:\.\d+)?)\s*g\s*\)/i)||text.match(/serving\s*size\s*[: ]\s*(\d+(?:\.\d+)?)\s*g\b/i);
+ if(serving)result.grams=Number(serving[1]);
+ const pats={calories:/^\s*calories\s*[: ]\s*(\d+(?:\.\d+)?)(?:\s*kcal)?\s*$/im,protein:/^\s*protein\s*[: ]?\s*(\d+(?:\.\d+)?)\s*g\b/im,carbs:/^\s*total\s+carbohydrate(?:s)?\s*[: ]?\s*(\d+(?:\.\d+)?)\s*g\b/im,fat:/^\s*total\s+fat\s*[: ]?\s*(\d+(?:\.\d+)?)\s*g\b/im,fiber:/^\s*dietary\s+fiber\s*[: ]?\s*(\d+(?:\.\d+)?)\s*g\b/im};
+ for(const [k,p] of Object.entries(pats)){const m=text.match(p);if(m)result[k]=Number(m[1])}
+ return result;
+}
+$('extract').onclick=()=>{const result=parseLabel($('ocr-text').value);if(!Object.keys(result).length){status('ocr-status','No unambiguous values found. Enter values manually.',true);return}keys.forEach(k=>{$('m'+k).value=result[k]??''});$('source').value='Nutrition label';$('base').value=result.grams||1;$('unit').value=result.grams?'g':'serving';setUnits();$('amount').value='';updateCalculation();status('ocr-status','Values copied to form. Verify the reference amount and all numbers before saving. Multi-column labels require particular care.')};
+$('lookup').onclick=async()=>{const code=$('barcode').value.trim();if(!/^\d{8,14}$/.test(code)){status('barcode-status','Enter the 8–14 digits below the barcode.',true);return}const btn=$('lookup');btn.disabled=true;status('barcode-status','Looking up product…');try{const response=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'.json?fields=product_name,nutriments',{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error();const result=await response.json(),p=result.product,n=p?.nutriments;if(result.status!==1||!n||!validNum(n['energy-kcal_100g']))throw Error();$('name').value=p.product_name||'Packaged food';$('source').value='Barcode lookup';$('base').value=100;$('unit').value='g';setUnits();$('amount').value='';const map={calories:'energy-kcal_100g',protein:'proteins_100g',carbs:'carbohydrates_100g',fat:'fat_100g',fiber:'fiber_100g'};keys.forEach(k=>$('m'+k).value=num(n[map[k]])??'');updateCalculation();status('barcode-status','Product found. Verify the per-100 g values and enter your portion.') }catch(e){status('barcode-status','Product not found, incomplete nutrition, or service unavailable. Use the package label instead.',true)}finally{btn.disabled=false}};
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='lean-strong-backup-'+dateStr(new Date())+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('restore').onchange=async()=>{try{const file=$('restore').files[0];if(!file)return;const restored=sanitize(JSON.parse(await file.text()));if(confirm('Replace current diary, recipes and settings with this backup?')){data=restored;save();render();status('backup-status','Backup restored.')}}catch(e){status('backup-status','Invalid or unreadable backup file.',true)}finally{$('restore').value=''}};
+setUnits();updateCalculation();render();
+</script>
+</body>
+</html>
