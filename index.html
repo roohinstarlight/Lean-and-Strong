@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-N3KhK3iHDbAx/pe4JF1ESvaz+LcWN2jfpNULjfnNVNA='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src https://api.nal.usda.gov https://world.openfoodfacts.org https://nourish-api.n-ali1.workers.dev; font-src 'self'; object-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-W5qBMCvtIgSDuiAYtcRhBDblMkS5Ugff20JbQp2T38U='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src https://api.nal.usda.gov https://world.openfoodfacts.org https://nourish-api.n-ali1.workers.dev; font-src 'self'; object-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <title>Nourish</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Nourish">
@@ -26,6 +26,20 @@
 .log-calorie-panel{background:#244737;border-color:#244737;color:#F6F4F0}
 .log-calorie-panel .calorie-stat{background:#3C5C49;border-color:#526E5C;color:#F6F4F0}
 .log-calorie-panel .calorie-stat span,.log-calorie-panel .calorie-stat strong,.log-calorie-panel .calorie-stat small,.log-calorie-panel .eyebrow,.log-calorie-panel .muted,.log-calorie-panel #open-daily-goals{color:#F6F4F0}
+
+.water-panel{background:#244737;color:#F6F4F0}.water-panel summary{cursor:pointer}.water-panel summary b{font-size:20px}.water-panel #water-summary{font-size:26px;font-weight:bold;margin:10px 0}.water-panel progress{width:100%;height:12px;accent-color:#C1D7C8}.water-panel #water-remaining{font-size:13px;margin:6px 0}.water-panel button{background:#3C5C49;color:#F6F4F0;border:1px solid #789080}.water-panel label{color:#F6F4F0}.water-buttons{display:flex;gap:8px;margin:14px 0}.water-buttons button{flex:1}.water-panel form{margin-top:12px}.water-panel .entry{color:#F6F4F0}.water-panel input,.water-panel select{color:#244737;background:#FDFBF8}#food-fold summary{cursor:pointer;margin:12px 0;color:#244737;font-weight:600}
+.water-panel summary,.water-panel summary b,.water-panel #water-summary,.water-panel #water-remaining,.water-panel #water-status{color:#F6F4F0}
+.water-panel details{border-top:0;margin:0;padding:0}
+
+.food-panel #food-fold,.water-panel #water-fold{margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
+.food-panel #food-fold summary{margin:0;font-weight:600}
+.water-panel{background:var(--surface);color:#244737}
+.water-panel summary,.water-panel #water-summary,.water-panel #water-remaining,.water-panel #water-status,.water-panel label,.water-panel .entry{color:#244737}
+.water-panel #water-summary{display:inline;font-size:inherit;font-weight:600;margin:0}
+.water-panel progress{display:block;width:100%;height:8px;margin:10px 0 5px;appearance:none;border:0;border-radius:8px;overflow:hidden;background:#E2E9E3;accent-color:#3C5C49}
+.water-panel progress::-webkit-progress-bar{background:#E2E9E3;border-radius:8px}.water-panel progress::-webkit-progress-value{background:#3C5C49;border-radius:8px}.water-panel progress::-moz-progress-bar{background:#3C5C49;border-radius:8px}
+.water-panel #water-remaining{font-size:13px;font-weight:400;color:#526B5D;margin:0}
+.water-panel #log-water{background:#244737;border:0;color:#F6F4F0}
 </style>
 </head>
 <body>
@@ -42,14 +56,15 @@
 <div id="today" class="view">
 <section class="panel hero"><div class="eyebrow">Daily nutrition</div><div id="energy"></div><div id="metrics" class="metrics"></div></section>
 <section class="panel" id="daily-goals-panel"><h2>Daily Nutrition Goals</h2><p class="muted">Set your daily calorie target here. The green summary updates immediately as you type.</p><form id="targets"><label>Daily calorie target (kcal)<input type="number" id="tcalories" min="0" step="any" inputmode="decimal" placeholder="e.g. 1500"></label><small>Use Save daily goals to keep the target on this device.</small><details><summary>Optional protein, carbohydrate, fat and fiber goals</summary><div class="grid" id="targetfields"></div></details><button type="button" id="save-targets" class="action">Save daily goals</button></form><p class="status" id="target-status" role="status"></p></section>
-<section class="panel"><div class="row"><div><h2 class="compact">Food diary</h2><p id="diary-date-label" class="muted compact"></p></div><button class="tiny" data-jump="log">+ Log food</button></div><div id="meals"></div></section>
+<section class="panel food-panel"><div class="row"><div><h2 class="compact">Food diary</h2><p id="diary-date-label" class="muted compact"></p></div><button class="tiny" data-jump="log">+ Log food</button></div><details id="food-fold"><summary id="food-summary">0 entries · 0 kcal</summary><div id="meals"></div></details></section>
+<section class="panel water-panel"><div class="row"><h2 class="compact">Water intake</h2><button type="button" class="tiny" id="log-water">+ Log water</button></div><details id="water-fold"><summary><div id="water-summary"></div><progress id="water-progress" max="64" value="0"></progress><div id="water-remaining"></div></summary><div class="water-buttons"><button type="button" data-water="8">+ 8 oz</button><button type="button" data-water="12">+ 12 oz</button><button type="button" data-water="16">+ 16 oz</button></div><form id="water-custom"><label>Custom amount<input id="water-amount" type="number" min="0.01" step="any" required></label><label>Unit<select id="water-unit"><option value="oz">oz</option><option value="ml">ml</option><option value="l">L</option></select></label><button>Add water</button></form><div id="water-entries"></div><form id="water-goal-form"><label>Daily water goal (oz)<input id="water-goal" type="number" min="1" max="300" step="any" required></label><button>Save water goal</button></form><p id="water-status" role="status"></p></details></section>
 <section class="panel"><div class="row"><h2 class="compact">Exercise</h2><button type="button" class="tiny secondary" data-jump="exercise">Log activity</button></div><div class="activity-summary" id="today-activity"></div></section>
 </div>
 <div id="log" class="view" hidden>
 <section class="panel log-calorie-panel"><div class="eyebrow">Daily calorie plan</div><div id="log-calorie-summary"></div></section>
 <section class="panel" id="food-entry-panel"><h2>Log food</h2><p class="muted">Describe what you ate.</p><form id="meal">
 <label>Food or drink name<input id="name" required maxlength="140" placeholder="e.g. 3 rotis, 75 g chicken, 3 tbsp rice"></label>
-<button type="button" id="ai-calculate" class="action">Calculate nutrition</button><p class="muted compact">Sends only the food description to Cloudflare and Gemini. Results are estimates.</p><p id="ai-status" class="status" role="status"></p><div id="simple-results" hidden><p class="muted compact">AI estimate</p><div id="simple-total" class="summary"></div><details id="ai-breakdown"><summary>View ingredients &amp; adjust portions</summary><div id="ai-items" hidden></div></details></div><div id="other-log"><p class="muted compact" style="text-align:center">Other ways to log</p><div class="alternative-log"><button type="button" class="secondary" id="open-barcode">Barcode lookup</button><button type="button" class="secondary" id="open-label">Nutrition label</button><button type="button" class="secondary" id="open-manual">Manual entry</button></div></div><details id="entry-details"><summary>Edit nutrition &amp; portions</summary><div class="entry-mode" role="group" aria-label="Manual entry method">
+<button type="button" id="ai-calculate" class="action">Calculate nutrition</button><p class="muted compact">Sends only the food description to Cloudflare and Gemini. Results are estimates.</p><p id="ai-status" class="status" role="status"></p><div id="simple-results" hidden><p class="muted compact">AI estimate</p><div id="simple-total" class="summary"></div><details id="ai-breakdown"><summary>View ingredients &amp; adjust portions</summary><div id="ai-items" hidden></div></details></div><div id="other-log"><p class="muted compact" style="text-align:center">Other ways to log</p><div class="alternative-log"><button type="button" class="secondary" id="open-manual">Manual entry</button><button type="button" class="secondary" id="open-barcode">Barcode lookup</button><button type="button" class="secondary" id="open-label">Nutrition label</button></div></div><details id="entry-details"><summary>Edit nutrition &amp; portions</summary><div class="entry-mode" role="group" aria-label="Manual entry method">
 <button type="button" id="mode-total" class="secondary" aria-pressed="true">Enter nutrition directly</button>
 <button type="button" id="mode-weight" class="secondary" aria-pressed="false">Log by weight</button>
 </div>
@@ -186,11 +201,12 @@ function referenceKey(r){return JSON.stringify([r.name,r.source,r.notes,r.base,r
 function sanitize(v){
  if(!v||!v.days||!v.targets||typeof v.days!=='object')throw Error('Invalid diary file');
  const clean=blank();
+ clean.waterGoal=Number.isFinite(v.waterGoal)&&v.waterGoal>=1&&v.waterGoal<=300?v.waterGoal:64;
  keys.forEach(k=>{if(validNum(v.targets[k]))clean.targets[k]=Number(v.targets[k])});
  for(const [d,z] of Object.entries(v.days)){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!z||!Array.isArray(z.meals))continue;
   const meals=z.meals.filter(m=>m&&typeof m.name==='string'&&validNum(m.calories)).map(m=>({name:m.name.slice(0,140),...(Number.isFinite(m.loggedAt)?{loggedAt:m.loggedAt}:{}),source:String(m.source||'Manual entry').slice(0,80),notes:String(m.notes||'').slice(0,200),portion:String(m.portion||'').slice(0,60),...(normalizeWeight(m.weight)?{weight:normalizeWeight(m.weight)}:{}),...Object.fromEntries(keys.map(k=>[k,num(m[k])]))}));
-  clean.days[d]={meals,body:Object.fromEntries(bk.filter(k=>validNum(z.body?.[k])).map(k=>[k,Number(z.body[k])])),activity:normalizeActivity(z.activity,z.body?.exercise)};
+  clean.days[d]={meals,body:Object.fromEntries(bk.filter(k=>validNum(z.body?.[k])).map(k=>[k,Number(z.body[k])])),activity:normalizeActivity(z.activity,z.body?.exercise),water:Array.isArray(z.water)?z.water.filter(x=>Number.isFinite(x)&&x>0&&x<=300):[]};
  }
  if(Array.isArray(v.recipes))clean.recipes=v.recipes.filter(r=>r&&typeof r.name==='string'&&validNum(r.calories)).map(r=>({name:r.name.slice(0,140),...Object.fromEntries(keys.map(k=>[k,num(r[k])]))}));
  if(Array.isArray(v.favorites))clean.favorites=v.favorites.map(normalizeReference).filter(Boolean).filter((r,i,a)=>a.findIndex(x=>referenceKey(x)===referenceKey(r))===i);
@@ -325,6 +341,7 @@ function fillMeal(m,index=null){
 }
 function render(){
  const d=current(),cal=sum(d.meals,'calories'),t=data.targets;
+ renderWater(d); $('food-summary').textContent=d.meals.length+(d.meals.length===1?' food entry · ':' food entries · ')+fmt(cal??0)+' kcal';
  const notice=$('diary-confirmation');notice.textContent=diaryNotice;notice.hidden=!diaryNotice;
  const diaryDate=$('day').value;$('diary-date-label').textContent=diaryDate?new Date(diaryDate+'T12:00:00').toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric',year:'numeric'}):'Select a diary date';
  const consumed=cal??0,hasTarget=validNum(t.calories),target=hasTarget?Number(t.calories):null,remaining=hasTarget?target-consumed:null;
@@ -604,6 +621,19 @@ $('food-search-form').onsubmit=e=>{e.preventDefault();searchFood()};
 $('recent-more').onclick=()=>{$('recent-more').dataset.expanded=String($('recent-more').dataset.expanded!=='true');render()};
 function openEntry(mode){$('entry-details').open=true;$('save-actions').hidden=false;if(mode!=='manual'){$('packaged-tools').open=true;$(mode==='barcode'?'barcode':'ocr-text').focus()}else $('mcalories').focus()}
 $('open-manual').onclick=()=>openEntry('manual');$('open-barcode').onclick=()=>openEntry('barcode');$('open-label').onclick=()=>openEntry('label');
+function renderWater(d){
+ const entries=d.water||[], goal=data.waterGoal||64,total=entries.reduce((a,b)=>a+b,0), round=x=>Math.round(x*10)/10;
+ $('water-summary').textContent=round(total)+' / '+goal+' oz · '+Math.round(total/goal*100)+'%';
+ $('water-progress').max=goal;$('water-progress').value=Math.min(total,goal);
+ $('water-remaining').textContent=round(Math.max(0,goal-total))+' oz remaining';$('water-goal').value=goal;
+ $('water-entries').replaceChildren();entries.forEach((amount,i)=>{const row=document.createElement('div');row.className='entry';const label=document.createElement('span');label.textContent=round(amount)+' oz';const b=document.createElement('button');b.type='button';b.textContent='Remove';b.className='tiny';b.onclick=()=>{ensure().water.splice(i,1);persistWater()};row.append(label,b);$('water-entries').append(row)});
+}
+async function persistWater(){const queued=save(),ok=queued&&vaultKey?await vaultWriteChain:queued;render();$('water-status').textContent=ok?'Saved.':'Could not save. Export a backup.';}
+function addWater(amount){if(!Number.isFinite(amount)||amount<=0||amount>300){$('water-status').textContent='Enter a positive amount up to 300 oz.';return;} (ensure().water??=[]).push(amount);persistWater();}
+$('log-water').onclick=()=>{$('water-fold').open=true;};
+document.querySelectorAll('[data-water]').forEach(b=>b.onclick=()=>addWater(Number(b.dataset.water)));
+$('water-custom').onsubmit=e=>{e.preventDefault();const n=Number($('water-amount').value),u=$('water-unit').value;addWater(u==='ml'?n/29.5735295625:u==='l'?n*1000/29.5735295625:n);$('water-amount').value='';};
+$('water-goal-form').onsubmit=e=>{e.preventDefault();const n=Number($('water-goal').value);if(Number.isFinite(n)&&n>=1&&n<=300){data.waterGoal=n;persistWater();}};
 renderCategories();setUnits();updateCalculation();setLockedUI(!!vaultRecord);render();
 
 const aiTokenKey='nourishAccessTokenV1';
